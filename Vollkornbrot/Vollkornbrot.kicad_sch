@@ -5014,7 +5014,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 102.87 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7274,7 +7274,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 102.87 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7763,7 +7763,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_1206_3216Metric"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 102.87 140.335 0)
 			(hide yes)
 			(show_name no)
